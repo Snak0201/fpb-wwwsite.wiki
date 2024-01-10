@@ -1,1 +1,2 @@
-Welcome to the fpb-wwwsite wiki!
+ほしのなか政府広報サイトのWikiです。
+URLは[こちら](http://hoshinonaka.net/)

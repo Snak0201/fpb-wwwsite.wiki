@@ -1,27 +1,45 @@
 # Issueのステータス定義
-GitHub ProjectsでIssueの管理を行う際、ステータスをどう定義するかを記載する。前提として、各Issueは次の項目を持つ。
+当プロジェクトでは、GitHub ProjectsでIssueの管理を行っている。Projectsのステータスをどう遷移させていくかを記載する。
+前提として、各Issueは次の項目を持つ。
 1. ユーザーストーリー（不具合として何が起こっているか）
 1. 詳細
-1. [優先度](https://github.com/Snak0201/fpb-wwwsite/wiki/%E5%84%AA%E5%85%88%E5%BA%A6%E3%81%AE%E4%BB%98%E3%81%91%E6%96%B9)
 1. 受け入れ条件
-1. 見積もり
+1. [優先度](https://github.com/Snak0201/fpb-wwwsite/wiki/%E5%84%AA%E5%85%88%E5%BA%A6%E3%81%AE%E4%BB%98%E3%81%91%E6%96%B9)
 1. 実装方針
-## Backlog
-- 機能の追加・改良・不具合修正案の状態
-  - 2まで記載されていること（不完全でも可）
+1. 見積もり
+## New issue
+- アイデア等をひとまず書きとめておき、徐々に詳細にしていく状態
+- 3.まで記載が終わった段階で、開発するかどうかを判断する
+  - 開発する場合、優先度・仮の見積もりをつけてBacklogに移動する
+  - 開発しない場合、IssueをNot planned（グレーの斜線）にしてReleased/Closedに移動する
+## Epic, Backlog
+- 受け入れ条件が分かっているIssueに対して、実装方針を書いている状態
+- 受け入れ条件が大きい場合、Epicとして取り扱ってタスク単位で子Issueを切っていく
+  - 親IssueはEpicに移動する
+  - Epicは子Issueが全てCloseした段階でReleased/Closedに移動する
+- 5.まで記載が終わった段階で、再見積もりを行ってReadyに移動する
 ## Ready
-- Issueがすぐに実装開始可能である状態
-  - 6まで記載されていること
-## In Progress
+- Issueの6.まで記載が終わっていて、すぐに実装開始可能である状態
+- 実装の前にIssueを最終確認する
+  - Issueの内容に不十分な部分がある場合はBacklogに戻す
+  - 開発しない場合、IssueをNot planned（グレーの斜線）にしてReleased/Closedに移動する
+- 開発を始めた場合、In progressに移動する
+## In progress
 - Issueの実装中である状態
-  - Issueと対応する下書きのプルリクエストがあること
-## In Review
+- 開発ブランチは原則下書きのプルリクエストを出し、Issueに紐づける
+- テストまで実装が終わったり、CIが通ったらIn reviewに移動する
+## In review
 - レビューを受けている状態
-  - Issueと対応するプルリクエストがCIを通りマージできること
+- レビューで問題がない場合、プルリクエストをマージしてIssueをDoneに移動する
 ## Done
-- リリース待ちの状態
-  - mainにマージが行われたこと
+- mainにマージが行われ、リリース待ちの状態
+- IssueはすでにCloseしている
+- リリースが行われた段階で、Released/Closedに移動する
 ## Released/Closed
 - リリースされた／Issueに対応しないことが決められた状態
-  - リリースが行われたこと
-  - Issueに原因のタグが付いたうえでCloseされたこと
+  - Released: リリースが行われた段階
+  - Closed: Not plannedになった段階
+- Closedは理由のラベルを付ける
+  - duplicate: 実装済みなどですでにある
+  - invalid: 内容が間違えている
+  - wontfix: これは実装しないと決めた

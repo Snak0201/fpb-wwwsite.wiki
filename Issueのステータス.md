@@ -38,6 +38,7 @@
 ## Released/Closed
 - リリースされた／Issueに対応しないことが決められた状態
   - Released: リリースが行われた段階
+    - Epicは子Issueが全てClose/Not plannedになった段階
   - Closed: Not plannedになった段階
 - Closedは理由のラベルを付ける
   - duplicate: 実装済みなどですでにある

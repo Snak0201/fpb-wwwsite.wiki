@@ -14,7 +14,7 @@
   - 開発しない場合、IssueをNot planned（グレーの斜線）にしてReleased/Closedに移動する
 ## Epic, Backlog
 - 受け入れ条件が分かっているIssueに対して、実装方針を書いている状態
-- 受け入れ条件が大きい場合、Epicとして取り扱ってタスク単位で子Issueを切っていく
+- 受け入れ条件がタスクのIssue2つ以上になる場合、Epicとして取り扱ってタスク単位で子Issueを切っていく
   - 親IssueはEpicに移動する
   - Epicは子Issueが全てCloseした段階でReleased/Closedに移動する
 - 5.まで記載が終わった段階で、再見積もりを行ってReadyに移動する

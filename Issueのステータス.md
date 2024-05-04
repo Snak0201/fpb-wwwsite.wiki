@@ -15,7 +15,8 @@
 ## Epic, Backlog
 - 受け入れ条件が分かっているIssueに対して、実装方針を書くまでの状態
 - 受け入れ条件がタスクのIssue2つ以上になる場合、Epicとして取り扱ってタスク単位で子Issueを切っていく
-  - 親IssueはEpicに移動し、子Issueとともにmilestoneに入れる
+  - 親IssueはEpicに移動し、milestoneを作成する
+  - Epic issueテンプレートを使って子Issueを切り、milestoneに入れる
   - Epicは子Issueが全てCloseした段階でReleased/Closedに移動する
 - 5.まで記載が終わった段階で以下の観点の確認を行い、見積もりを行ってReadyに移動する
   - Issueの理由を読んでから記載を行った

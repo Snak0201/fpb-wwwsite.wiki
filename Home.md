@@ -11,4 +11,4 @@ https://hoshinonaka.net
 * [fpb-wwwview](https://github.com/Snak0201/fpb-wwwview/)
   * Next.js製フロントエンド
 * [fpb-wwwapi](https://github.com/Snak0201/fpb-wwwapi/)
-  * Django製API
+  * Django製公開API

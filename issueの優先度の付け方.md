@@ -1,5 +1,5 @@
 # GitHub Projectsにおける優先度の付け方
-GitHub Projectsにおける優先度（Priority）の付け方を記載する。受け入れ条件が記載された状態から優先度をつける。
+GitHub Projectsにおける各issueの優先度（Priority）の付け方を記載する。受け入れ条件が記載された状態から優先度をつける。
 ## enhancement優先度
 - P1
   - P2のタスクをブロックしているもの

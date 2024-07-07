@@ -15,3 +15,6 @@ https://hoshinonaka.net
   * Next.js製フロントエンド
 * [fpb-wwwapi](https://github.com/Snak0201/fpb-wwwapi)
   * Django製公開API
+
+## Issueテンプレート
+Issueを切る際は適切なテンプレートを使用してください。また、共通テンプレート（テンプレート名の先頭にリポジトリの名前を含まないもの）を編集する際は、全リポジトリに修正を反映してください。

@@ -1,5 +1,6 @@
-# GitHub Projectsにおける優先度の付け方
-GitHub Projectsにおける各issueの優先度（Priority）の付け方を記載する。受け入れ条件が記載された状態から優先度をつける。
+GitHub Projectsにおける各issueの優先度（Priority）の付け方を記載する。
+## 優先度をつける時期
+[Issueのステータス定義](https://github.com/Snak0201/fpb-wwwsite/wiki/Issue%E3%81%AE%E3%82%B9%E3%83%86%E3%83%BC%E3%82%BF%E3%82%B9%E5%AE%9A%E7%BE%A9)において、New issueからBacklogへ移行する前に優先度を付与する。**Backlogに優先度がないissueを置くことはできない**。
 ## enhancement優先度
 - P1
   - P2のタスクをブロックしているもの

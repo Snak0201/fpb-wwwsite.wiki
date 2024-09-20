@@ -1,20 +1,22 @@
-# この記事について
-ほしのなか政府広報サイトでは、GitHub ProjectsでIssueの管理を行っている。Projectsのステータスをどう遷移させていくかを記載する。
+ほしのなか政府広報サイトの開発では、GitHub Projectを用いてIssueの管理を行っている。Project上のステータスはIssueの状態を表しており、どのように運用するかを記載する。
+## Issueの項目
 前提として、各Issueは次の項目を持つ。
 1. 理由（不具合として何が起こっているか）
 1. 詳細
 1. 受け入れ条件
 1. [優先度](https://github.com/Snak0201/fpb-wwwsite/wiki/%E5%84%AA%E5%85%88%E5%BA%A6%E3%81%AE%E4%BB%98%E3%81%91%E6%96%B9)
+1. Backlogステータス
 1. 実装方針
 1. 見積もり
-## New issue
-- アイデア等をひとまず書きとめておき、徐々に詳細にしていく状態
-- 3.まで記載が終わった段階で、開発するかどうかを判断する
-  - 開発する場合、優先度をつけてBacklogに移動する
-  - 開発しない場合、IssueをNot planned（グレーの斜線）にしてReleased/Closedに移動する
-## Epic, Backlog
-- 受け入れ条件が分かっているIssueに対して、実装方針を書くまでの状態
-- 受け入れ条件がタスクのIssue2つ以上になる場合、Epicとして取り扱ってタスク単位で子Issueを切っていく
+## ステータス遷移
+ステータスの遷移は次のように行われる
+### New issue
+- 依頼者がアイデア等をひとまず書きとめておく状態
+- 依頼者がIssueを切るとワークフローによりProjectのNew issueに追加される
+- 開発者はIssueを軽く確認し、Product Backlogに入れる
+## Product Backlog
+- Issueが開発予定である状態
+- 受け入れ条件がタスクのIssue2つ以上になる場合、開発者はEpicとして取り扱ってタスク単位で子Issueを切っていく
   - 親IssueはEpicに移動し、milestoneを作成する
   - Epic issueテンプレートを使って子Issueを切り、milestoneに入れる
   - Epicは子Issueが全てCloseした段階でReleased/Closedに移動する
